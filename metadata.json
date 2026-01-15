@@ -1,0 +1,7 @@
+{
+  "name": "Annapurna: Hunger-Waste Paradox Solver",
+  "description": "A comprehensive digital platform connecting surplus food donors with needy shelters in India using AI-driven matching, spoilage prediction, and logistics optimization.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
